@@ -1,6 +1,6 @@
 # Part 2 — Claude Code 구성 요소 (재료)
 
-**상태**: Clarify 단계 대기 (Part 1 완료 후 진입)
+**상태**: Clarify 완료 — 노트 작성 완료 (part-2-notes.md)
 **작성 시작**: 2026-04-23
 
 ---
@@ -106,15 +106,24 @@ Claude Code라는 하네스의 **실체적 부품**을 빠짐없이 파악한다
 
 ## 4. 내가 이미 아는 것
 
-- [ ] (비워둠)
+- [x] **CLAUDE.md (Memory)** — Project 1에서 직접 작성·배포까지 완료
+- [x] **Slash Commands** — 매 세션 직접 사용 중 (/plugin, /pdca 등)
+- [x] **Skills** — bkit를 통해 로드·실행 구조 경험
+- [x] **Plugins** — /plugin install·marketplace 직접 사용
+- [x] **Ralph** — Part 3 학습으로 개념 파악 (bash 루프 + Stop 훅)
 
 ## 5. 내가 모르는 것
 
-- [ ] (비워둠)
+- [ ] **Hooks** — 이름은 알지만 26개 이벤트가 무엇인지, 실제 어떻게 설정하는지 불명확
+- [ ] **Checkpoints** — 존재 자체를 처음 알았음
+- [ ] **Agent SDK** — Python/TypeScript 라이브러리로서의 Claude Code 개념이 생소
+- [ ] **MCP, Subagents** — 직접 써본 적 없음 (별도 확인 필요)
 
 ## 6. 질문 · 검증하고 싶은 것
 
-- (비워둠)
+- Hooks: 비개발자가 실제로 쓸 수 있는 훅 사례가 있는가?
+- Checkpoints: 어느 시점에 저장하고, 어떻게 되감는가?
+- Agent SDK: 비개발자에게도 관련이 있는가, 아니면 개발자 전용인가?
 
 ## 7. 실습 하네스 후보 (Clarify 후 결정)
 

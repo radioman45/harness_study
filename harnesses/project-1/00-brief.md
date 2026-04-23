@@ -20,7 +20,8 @@
 | Context | ✅ 완료 |
 | Plan | ✅ 완료 |
 | Generate | ✅ 완료 — CLAUDE.md 초안 |
-| Evaluate | ✅ 승인 — 배포 대기 |
+| Evaluate | ✅ 승인 |
+| Deploy | ✅ 완료 — `CLAUDE.md` (저장소 루트) |
 
 ## 제약
 
